@@ -1,0 +1,23 @@
+# Node & Python
+node_modules/
+dist/
+build/
+.vite/
+__pycache__/
+*.pyc
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Database files (generated locally via seed)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

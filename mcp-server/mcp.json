@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "nike-d2c-inventory": {
+      "command": "npx",
+      "args": ["tsx", "src/index.ts"],
+      "cwd": "./mcp-server",
+      "env": {
+        "MCP_TRANSPORT": "stdio",
+        "BACKEND_API_URL": "http://localhost:4000",
+        "MCP_AGENT_ID": "agent-manager-01",
+        "MCP_AGENT_API_KEY": "nke_agent_mgr_secret_2026"
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+sku,name,brand,category,sub_category,price,cost,stock_quantity,reorder_point,warehouse,size_range,colorway
+NKE-ZMX-101,Nike ZoomX Streakfly,Nike,Footwear,Running,160,56,42,15,US-WEST-01,US 7-13,White/Volt
+NKE-AJ4-102,Air Jordan 4 Retro Bred Reimagined,Nike,Footwear,Basketball,215,76,11,20,US-EAST-02,US 7-14,Black/Fire Red
+NKE-ACG-103,Nike ACG Moc PRM,Nike,Footwear,Outdoor,100,35,65,15,US-WEST-01,US 6-13,Anthracite
+NKE-TFW-104,Nike Tech Fleece Windrunner,Nike,Apparel,Hoodies,145,48,55,20,EU-CENTRAL-01,XS-XXL,Obsidian/Black
+NKE-TRN-105,Nike Pro Dri-FIT Tight Top,Nike,Apparel,Tops,45,14,190,30,US-EAST-02,S-XXL,Black/White
